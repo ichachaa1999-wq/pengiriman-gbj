@@ -1,0 +1,3 @@
+# Pengaturan di level project
+# Mencegah listing direktori
+Options -Indexes
